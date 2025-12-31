@@ -1,0 +1,10 @@
+Algorithm Gateway_Pathfinding
+Step 1: Receive path request from ControlRoom.
+Step 2: Check gateway status (open/closed).
+Step 3: If gateway is open:
+    - Forward path directly to Vehicle module.
+Step 4: If gateway is blocked:
+    - Run local pathfinding to reroute around gateway.
+    - Update path with new route
+Step 5: Send updated path back to ControlRoo
+Step 6: Log gateway usage and traffic load
