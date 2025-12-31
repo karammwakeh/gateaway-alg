@@ -1,0 +1,7 @@
+Algorithm Steps:
+- Step 1: Receive path request from control-room.
+- Step 2: Validate gateway availability (open/closed).
+- Step 3: If gateway open → forward path to vehicle.
+- Step 4: If gateway blocked → run local pathfinding to reroute around gateway.
+- Step 5: Send updated path back to control-room.
+- Step 6: Log gateway usage and traffic load
